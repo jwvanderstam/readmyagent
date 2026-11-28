@@ -13,6 +13,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 ### Changed
 
 - A manual sync lists the whole Drive folder instead of the files changed since the last sync, so older files are backfilled. Cron and on-open syncs stay incremental.
+- CodeQL action 4.39.4 for both `init` and `analyze`. Dependabot now updates the CodeQL steps together, groups only minor and patch updates of dev dependencies (majors come as separate pull requests), and skips major `@types/node` updates while the runtime is Node 22.
 
 ### Fixed
 

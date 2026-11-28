@@ -7,7 +7,16 @@ updates:
     groups:
       dev-dependencies:
         dependency-type: development
+        update-types: [minor, patch]
+    ignore:
+      # Types follow the Node runtime in engines and .nvmrc (22.x).
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    groups:
+      # init and analyze must run the same CodeQL version.
+      codeql-action:
+        patterns: ["github/codeql-action*"]
