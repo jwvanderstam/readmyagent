@@ -24,7 +24,7 @@
   "dependencies": {
     "@neondatabase/serverless": "1.2.1",
     "@vercel/oidc": "^4.0.9",
-    "cron-parser": "5.10.6",
+    "cron-parser": "5.10.7",
     "drizzle-orm": "0.45.4",
     "google-auth-library": "^11.3.4",
     "next": "16.4.6",
