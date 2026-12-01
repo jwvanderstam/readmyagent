@@ -22,7 +22,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@neondatabase/serverless": "1.2.1",
+    "@neondatabase/serverless": "1.2.2",
     "@vercel/oidc": "^4.0.9",
     "cron-parser": "5.10.6",
     "drizzle-orm": "0.45.4",
